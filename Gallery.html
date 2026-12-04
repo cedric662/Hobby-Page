@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixelPlay - Gallery</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="nav">
+        <a href="index.html">
+            <h2 class="logo">PixelPlay</h2>
+        </a>
+        <ul class="menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Gallery.html" class="act">GameInfo</a></li>
+            <li><a href="Gear.html">Gear</a></li>
+            <li><a href="Events.html">Events</a></li>
+            <li><a href="Community.html">Community</a></li>
+            <li><a href="join.html">Join Us</a></li>
+        </ul>
+    </nav>
+
+    <div class="head">
+        <h1>Game Info</h1>
+        <p>Take a look at our favourite games and hobby highlights.</p>
+    </div>
+
+    <div class="container my-5">
+        <div class="box">
+            <h2>Our Games Showcase</h2>
+            <p>Filter through our rotation using the dynamic filter controls below:</p>
+            <div class="d-flex flex-wrap gap-2 my-3">
+                <button class="g-btn" onclick="showGame('All')">All</button>
+                <button class="g-btn" onclick="showGame('Action')">Action</button>
+                <button class="g-btn" onclick="showGame('Strategy')">Strategy</button>
+                <button class="g-btn" onclick="showGame('Multiplayer')">Multiplayer</button>
+            </div>
+            <div id="gameGrid" class="mt-2">
+            </div>
+        </div>
+
+        <div class="video">
+            <h2>Gaming Tips</h2>
+            <iframe width="450" height="250" src="https://www.youtube.com/embed/hwVhTQdjW_8" allowfullscreen>
+            </iframe>
+
+            <iframe width="450" height="250" src="https://www.youtube.com/embed/vEXPVGE-ZaU" allowfullscreen>
+            </iframe>
+
+            <iframe width="450" height="250" src="https://www.youtube.com/embed/cAFOppCSUHI" allowfullscreen>
+            </iframe>
+
+            <iframe width="450" height="250" src="https://www.youtube.com/embed/ccNszz76Mf0?si=Cg7zCFgV40CB1eZ8"
+                allowfullscreen>
+            </iframe>
+
+            <iframe width="450" height="250" src="https://www.youtube.com/embed/tbE-0Gjz93M?si=CYuKcsdrpXgG7Ly3"
+                allowfullscreen></iframe>
+
+            <iframe width="450" height="250" src="https://www.youtube.com/embed/OY2fg6RWWp4?si=mC5HCYTcSGj6EDx7"
+                allowfullscreen></iframe>
+        </div>
+
+        <div class="link">
+            <h2>Useful Links</h2>
+            <ul>
+                <li><a href="https://www.ign.com" target="_blank"><img
+                            src="https://www.google.com/s2/favicons?sz=64&domain=ign.com" alt="IGN">IGN</a></li>
+                <li><a href="https://store.steampowered.com" target="_blank"><img
+                            src="https://www.google.com/s2/favicons?sz=64&domain=store.steampowered.com"
+                            alt="Steam">Steam</a></li>
+                <li><a href="https://www.twitch.tv" target="_blank"><img
+                            src="https://www.google.com/s2/favicons?sz=64&domain=twitch.tv" alt="Twitch">Twitch</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <footer class="foot">
+        <p>&copy; 2026 PixelPlay Gaming Club</p>
+        <p>Made for UX Design in Web Development</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

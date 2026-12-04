@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixelPlay Gaming Club - Events</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="nav">
+        <a href="index.html">
+            <h2 class="logo">PixelPlay</h2>
+        </a>
+        <ul class="menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Gallery.html">GameInfo</a></li>
+            <li><a href="Gear.html">Gear</a></li>
+            <li><a href="Events.html" class="act">Events</a></li>
+            <li><a href="Community.html">Community</a></li>
+            <li><a href="join.html">Join Us</a></li>
+        </ul>
+    </nav>
+
+    <div class="head">
+        <h1>Upcoming Events</h1>
+        <p>Meetups, tournaments and socials — mark your calendar!</p>
+    </div>
+
+    <div class="container my-5">
+
+        <div class="box">
+            <h2>What's Coming Up</h2>
+            <p>Filter events by type below, or scroll to see everything on the calendar.</p>
+
+            <div class="d-flex flex-wrap gap-2 my-3">
+                <button class="g-btn" onclick="showEvents('All')">All</button>
+                <button class="g-btn" onclick="showEvents('Weekly')">Weekly</button>
+                <button class="g-btn" onclick="showEvents('Tournament')">Tournament</button>
+                <button class="g-btn" onclick="showEvents('Social')">Social</button>
+            </div>
+
+            <div id="eventsGrid" class="mt-2"></div>
+        </div>
+
+        <div class="box">
+            <h2>Can't Make It In Person?</h2>
+            <p class="j-text" style="text-align: left;">
+                Weekly meetups are also live on our Discord voice channel for members who can't get to the campus
+                gaming room. Just hop into the "Meetup Room" channel at the usual time and someone will fill you in.
+            </p>
+            <div class="link">
+                <ul>
+                    <li>
+                        <a href="https://discord.gg/vJyNNvUZ8" target="_blank" class="link-purple">
+                            <img src="https://cdnjs.cloudflare.com/ajax/libs/simple-icons/15.16.0/discord.svg"
+                                alt="Discord Logo" width="24" height="24">
+                            Discord
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <footer class="foot">
+        <p>&copy; 2026 PixelPlay Gaming Club</p>
+        <p>Made for UX Design in Web Development Assignment</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
